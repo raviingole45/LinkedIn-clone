@@ -1,0 +1,1099 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Source Sans Pro', sans-serif;
+      background-color: #e9e5df;
+
+}
+/* This is a navbar  */
+.main-nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: 64px;
+    width: 100%;
+    background-color: white;
+    align-items: center;
+    padding: 2px 100px 2px 130px;
+    z-index: 3;
+}
+.main-nav img,span{
+    cursor: pointer;
+}
+.nav-sec1{
+    width: 30%;
+    display: flex;
+    align-items: center;
+}
+.nav-sec1 input{
+    width: 80%;
+    border-radius: 25px;
+    height: 40px;
+    padding-left: 10px;
+    border: 1px solid grey;
+}
+#img2{
+       height: 15px;
+    width: 15px;
+}
+.nav-sec2{
+    width: 50%;
+    display: flex;
+    padding-left: 10px;
+    padding-top: 1rem;
+    height: 52px;
+    font-size: 12px;
+    font-weight: 400;
+}
+.sec2-one{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.sec2-one img{
+    height: 24px;
+    width: 24px;
+}
+.nav-sec3{
+    width: 20%;
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+    padding-top: 1rem;
+}
+.sec3-one, .sec3-two{
+    width: 100%;
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 52px;
+}
+.sec3-one img{
+    height: 20px;
+    width: 20px;
+    margin-bottom: 4px;
+}
+.sec3-two img{
+    height: 20px;
+    width: 20px;
+    margin-bottom: 4px;
+}
+.siemens{
+    display: flex;
+    padding-left: 30px;
+    gap: 20px;
+    margin-top: -25px;
+}
+.follow-promote span{
+    margin-left: 80px;
+}
+.nav-sec1{
+    width: 30%;
+    display: flex;
+    align-items: center;
+}
+.nav-sec1 input{
+    width: 80%;
+    border-radius: 25px;
+    height: 34px;
+    padding-left: 10px;
+    border: 1px solid grey;
+}
+#img2{
+    height: 24px;
+    width: 24px;
+}
+.nav-sec2{
+    width: 50%;
+    display: flex;
+    padding-left: 10px;
+    height: 52px;
+    font-size: 12px;
+    font-weight: 400;
+}
+.sec2-one{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.sec2-one img{
+    height: 24px;
+    width: 24px;
+}
+.nav-sec3{
+    width: 20%;
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+}
+.sec3-one, .sec3-two{
+    width: 100%;
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 52px;
+}
+.sec3-one img{
+    height: 20px;
+    width: 20px;
+    margin-bottom: 4px;
+}
+.sec3-two img{
+    height: 20px;
+    width: 20px;
+    margin-bottom: 4px;
+}
+div{
+    width: 100%;
+    background-color: white;
+margin-bottom: 1rem;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+   margin: 2rem 3rem;
+}
+/* Thsis is sections starts from here  */
+.left-section{
+width: 20%;
+}
+.left1{
+height: 265px;
+background-color: white;
+border-radius: 4px;
+}
+.profile-details h3{
+font-size: 25px;
+color: black;
+font-weight: 600;
+}
+.profile-details .golden-logo{
+    height: 18px;
+    width: 18px;
+}
+.profile-details{
+  padding-left: 20px;
+}
+.profile-details h3,span,p{
+cursor: pointer;
+}
+.web-pune{
+    margin-top: -15px;
+}
+.left1 p{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+}
+.pune{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 12px;
+    margin-top: 4px;
+   color: #555;
+}
+.skillectedlogo{
+    height: 27px;
+    width: 27px;
+}
+.pune-skillected{
+ margin-top: -10px;
+    display: flex;
+    gap: 2px;
+}
+/* decendant */
+.pune-skillected span{
+    margin-top: 4px;
+    font-size:15px ;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 13px;
+      font-weight: 500;
+}
+.backgraoundimg{
+    margin-top: 0;
+    height: 80px;
+    width: 100%;
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+}
+
+.profile-img{
+height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 2px white solid;
+    margin-left: 24px;
+    margin-top: -35px;
+}
+
+/* section 1 div 2 starts from here */
+.left2{
+ height: 122px;
+border-radius: 4px ;
+}
+/* this is div of post impressions and profile viewers */
+.post-imp{
+padding-left: 20px;
+padding-right: 20px;
+background-color: transparent;
+height: 65px;
+}
+/* combinators are used */
+div>ul li{
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 12px;
+        font-weight: 500;
+}
+div>ul{
+    display: flex;
+  justify-content: space-between;
+}
+ul{
+    padding-top: 20px;
+}
+ul>strong,span{
+ list-style: none;
+}
+ul>strong{
+    color: #0A66C2;
+    gap: 10px;
+}
+div{
+    border-radius: 4px;
+}
+.perfect{
+    height:10px;
+    width: 10px;
+    border-radius: 2px;
+}
+.premium-perfect{
+    margin-top: -10px;
+    padding-top: 15px;
+    padding-left: 20px;
+}
+/* combinator are used here */
+.premium-perfect>span{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* section 3 div 3 starts from here */
+.left3{
+    display: flex;
+    flex-direction: column;
+   gap: 15px;
+    border-radius: 16px;
+padding-left: 40px;
+}
+/* combinators are used here */
+.left3 .items{
+    color: black;
+}
+.left3 i{
+    color: black;
+    gap: 2rem;
+    margin-left: -2rem;
+}
+.item1{
+  text-decoration: none;
+   gap: 3rem;
+}
+.box4-1{
+    margin: -0.5px 0px 8px ;
+    padding: 6px;
+    display: block;
+    border: 2px ;
+    border-radius: 4px;
+}
+.box4-1>a{
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+}
+.items{
+    margin-left: 0.8rem;
+    color: #000000E6;
+    font-weight: 500;
+    padding: 2px;
+}
+.items:hover{
+    text-decoration: underline;
+}
+#item2{
+    margin-left: 6px;
+}
+#item3{
+    margin-left: 10px;
+}
+.box4-1 a{
+    margin-bottom: 2px;
+    line-height: 2rem;
+    padding: 8px;
+}
+.box4-1 span{
+ font-size: 12px;
+        font-weight: 600;
+}
+
+/* Here the middle section is start */
+.middle-section{
+    width: 100%;
+}
+.middle1{
+    width: 100%;
+    border-radius: 4px;
+}
+.searchbar2{
+
+border-radius: 35px;
+    height: 50px;
+    width: 100%;
+}
+.img-searchbar2{
+    display: flex;
+    gap: 10px;
+      padding-left: 10px;
+      align-items: center;
+}
+.img-searchbar2>img{
+height: 50px;
+width: 50px;
+}
+.img-searchbar2>div{
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+      height: 40px;
+    width: 500px;
+}
+/* combinators are used here*/
+.middle1{
+    width: 100%;
+        border-radius: 4px;
+}
+.youtube-photo-article{
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    
+}
+/* this is for youtube icon */
+.youtube-photo-article{
+    width: 100%;
+}
+.youtube-video{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.youtube-video>span{
+    font-size: 15px;
+}
+.youtube-video>img{
+    height: 30px;
+    width: 30px;
+}
+
+/* this is for photos icon */
+.photos-gallery{    
+        justify-content: center;
+        
+        width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.photos-gallery>span{
+    font-size: 15px;
+        /* width: 25px; */
+}
+.photos-gallery>img{
+    height: 25px;
+    width: 25px;
+}
+
+/* this is hr sort by top */
+.sortbyhr,.sortby{
+    margin-bottom: -10px;
+}
+.sortby{
+    padding-right: 6px;
+    margin-top: -14px;
+    display: flex;
+    justify-content: end;
+    background-color: transparent;
+}
+.sortbyhr{
+    width: 83%;
+}
+/* this is for article icon */
+.write-article{
+        justify-content: center;
+        width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.write-article>span{
+    font-size: 15px;
+}
+.write-article>img{
+    height: 25px;
+    width: 25px;
+}
+ /* Here the middle sections 2nd div start is start */ 
+  .middle-section .middle2,.middle3,.middle1,.middle4,.middle5{
+    border-radius: 7px;
+  }
+ .middle2{
+    width: 100%;
+        border-radius: 4px;
+ }
+ /* combinators used here */
+ .sug{
+    color: #00000099;
+    font-size: 14px;
+        display: flex;
+ align-items: center;
+ justify-content: center;
+ justify-content: start;
+ margin-top: 23px;
+ }
+.suggest{
+    padding-left: 10px;
+    margin-top: 15px;
+    display: flex;
+    height: 30px;
+ width: 100%;
+}
+.xmark-ellipsis{
+  margin-top: 14px;
+padding-right: 10px;
+    display: flex;
+ justify-content: flex-end;
+ gap: 10px;
+}
+.xmark-ellipsis img{
+     height: 20px;
+    width: 20px;
+}
+/* profile of rensith gonalgada */
+.follow-rensith{
+    margin-top: 10px;
+    display: flex;
+}
+.rensith-img{
+    display: flex;
+    height: 50px;
+    width: 50px;
+}
+.rensith>h3{
+    font-size: 20px;
+    color: #000000E6;
+}
+.rensith>span{
+    font-size: 14px;
+    color: #00000099;
+     margin-top: 5px;
+     z-index: 2;
+}
+.rensith{
+    padding-left: 10px;
+    display: flex;
+    gap: 2px;
+}
+.rensith .tick{
+    margin-top: 5px;
+    height: 20px;
+    width: 20px;
+}
+.follow{
+display: flex;
+    width: 30%;
+justify-content: end;
+padding-right: 20px;
+}
+.follow>img{
+    margin-top: 4px;
+    height: 20px;
+    width: 20px;
+}
+.follow>span{
+    font-weight: 600;
+    color: #0A66C2;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.developer {
+   margin-top: -55px;
+    padding-left: 65px;
+    display: flex;
+    flex-direction: column;
+}
+.developer span{
+            background-color: transparent;
+    margin-top: -15px;
+    font-weight: 900;
+color: #0A66C2;
+}
+.under span{
+     margin-top: -20px;
+     color: #00000099;
+     font-size: 13px;
+}
+.earth-icon{
+   margin-top: -10px;
+    height: 15px;
+    width: 15px;
+}
+.earth-1d{
+    margin-top: 10px;
+    display: flex;
+}
+.earth-1d span{
+    color: #00000099;
+    font-size: 12px;
+    margin-top: -10px;
+}
+/* this is a first post */
+.full::before{
+    content: '🧑‍💻';
+}
+.full::after{
+    content: '😍💯   ...more' ;
+}
+.full-more{
+    margin-top: -20px;
+    padding-left: 20px;
+    display: flex;
+}
+/* here the first post */
+.firstpost-img{
+    width: 100%;
+}
+.like-button img{
+    height: 20px;
+    width: 20px;
+}
+.like-button{
+    display: flex;
+   margin-top: -10px;
+}
+.like-comment{
+    padding-left: 20px;
+    align-items: center;
+    display: flex;
+    margin-bottom: -12px;
+}
+.comment{
+ margin-top: -20px;
+    display: flex;
+    justify-content: end;
+}
+.comment-buttons{
+    margin-top: 12px;
+    display: flex;
+}
+.comment-buttons span{
+    margin-top: 10px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/* this are the comment imgs combined  */
+.thumb-like{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.comment-img{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+     gap: 5px;
+}
+.repost-img{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+     gap: 5px;
+}
+.send-img{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+     gap: 5px;
+}
+.comment-buttons img{
+    margin-top: 10px;
+height: 20px;
+width: 20px;
+}
+/* middle section  2nd div starts from here  */
+/* combinator is used here */
+.middle3{
+    width: 100%;
+    border-radius: 16px;
+}
+.genailogo,.genai{
+   width: 48%;
+   margin-top: 12px;
+}
+.genailogo img{
+    margin-left: 30px;
+height: 90px;
+width: 90px;
+}
+.genai{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+.genai h3{
+    font-size: 20px;
+    color: black;
+}
+.genai .six, .fiveh{
+color: #00000099;
+font-size: 15px;
+}
+.genai .contact{
+    font-weight: 900;
+    color: #0A66C2;
+}
+.genai img{
+    height: 15px;
+    width: 15px;
+}
+.video-post{
+    display: flex;
+   margin-bottom: -20px;
+}
+.xmark-ellipsis2{
+    display: flex; 
+    justify-content: end;
+}
+.xmark-ellipsis2 img{
+height: 20px;
+width: 20px;
+}
+.unitree,.ther1{
+    padding-left: 30px;
+}
+.unitree::after{
+    content: '🤯';
+}
+
+.ther1::after{
+    content: '  ...more';
+}
+.video1{
+    width: 100%;
+}
+/* from here the section thirds 4th div start */
+.follow-promote{
+color: #00000099;
+font-size: 14px;
+}
+.siemens-rensith h3{
+color:black;
+font-size: 20px;
+}
+.under-fomo{
+    display: flex;
+       flex-direction: column;
+    margin-top: -43px;
+    margin-left: 20px;
+    background-color: transparent;
+}
+.ever-honik{
+    padding-left: 20px;
+}
+.honik::after{
+    content: '  ...more';
+}
+strong{
+    color: #0A66C2;
+}
+.siemens img{
+    height: 50px;
+    width: 50px;
+}
+/* from here the section thirds 5th div start  */
+.silent{
+    padding-left: 30px;
+    margin-top: -20px;
+}
+.toall{
+      padding-left: 30px;
+}
+.silent::before{
+content: '💔';
+}
+.toall::after{
+    content: ' ...more';
+}
+.earth-1d2 span{
+    margin-top: -20px;
+    color: #00000099;
+    font-size: 15px;
+    font-weight: normal;
+}
+.earth-1d2{
+    margin-top: -15px;
+}
+/* section 3rd starts from here */
+.right-section{
+    width:  22%;
+}
+.right1{
+    display: flex;
+    flex-direction: column;
+}
+/* combinator used here */
+/* this div is used for linkedin news and popup icon */
+.linkedinnews{
+    justify-content: space-between;
+    padding: 0px 20px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-weight: 500;
+}
+.stories{
+    margin-top: -8px;
+}
+.right1 .ago,h3{
+    color: #00000099;
+}
+.right1 img{
+height: 15px;
+    width: 15px;
+}
+.beng, .ago, .stories{
+     padding-left: 20px;
+}
+.beng{
+margin-top:10px ;
+font-size: 15px;
+font-weight: 700;
+color: #000000E6;
+}
+ .ago{
+    font-size: 13px;
+}
+button{
+    all: unset;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+select{
+      background: transparent;
+  border: none;
+}
+.btnshowmore{
+    margin-top: -15px;
+    height: 20px;
+    width: 100%;
+}
+/* todyas puzles start from here */
+.remaining{
+     width: 100%;
+}
+.remaining h3{
+padding-left: 20px;
+margin-top: 10px;
+}
+/* zip icon and zip rank and connenctions  */
+.zip-img-con{
+    margin-top: 20px;
+   height: 30px;
+   width: 100%;
+    display: flex;
+    padding-left: 20px;
+    gap: 10px;
+}
+.zip-img-con img{
+      height: 32px;
+    width: 32px;
+}
+.zip-img-con span{
+    color: #00000099;
+    font-size: 12px;
+}
+.zip{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+/* tongo icon and tongo rank and connenctions  */
+.tongo-img-con{
+    height: 30px;
+   width: 100%;
+    display: flex;
+    padding-left: 20px;
+    gap: 10px;
+}
+.tongo-img-con img{
+      height: 32px;
+    width: 32px;
+}
+.tongo-img-con span{
+    color: #00000099;
+    font-size: 12px;
+}
+.tongo{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+/* queen icon and queen rank and connenctions  */
+.queen-img-con{
+       height: 30px;
+       width: 100%;
+    display: flex;
+    padding-left: 20px;
+    gap: 10px;
+}
+.queen-img-con img{
+    height: 32px;
+    width: 32px;
+}
+.queen-img-con span{
+    color: #00000099;
+    font-size: 12px;
+}
+.queen{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+/* section 3rd div 2nd starts from here*/
+.right2{
+            position: sticky;
+top: 65px;
+    border-radius: 16px;
+    background-color: transparent;
+}
+.right2 img{
+     width: 100%;
+    height: 260px;
+    border-radius: 5px;
+}
+/* section 3rd div 3rd starts from here*/
+/* footer */
+.right3{
+          background-color: #e9e5df;
+                     position: sticky;
+    top: 21.8rem;
+}
+.ulli{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 250px;
+    margin-left: 27px;
+}
+.li1 {
+display: flex;
+justify-content: space-around;
+   color: #00000099;
+    font-size: 15px;
+}
+.linkedin-image{
+padding-left: 27px;
+    margin-top: 14px;
+ background-color: #e9e5df;
+ display: flex;
+ gap: 5px;
+}
+.linkedin{
+       height: 20px;
+    width: 70px;
+}
+.linkedin-image span{
+    margin-top: 2px;
+    font-size: 15px;
+}
+
+/* RESPONSIVE LAYOUT */
+ @media screen and (min-width: 1024px) {
+  .left-section {
+    width: 20%;
+  }
+  .middle-section {
+    width: 45%;
+  }
+  .right-section {
+    width: 22%;
+  }
+  .main-nav{
+    padding:0px 30px 0px 45px;
+  }
+  #img2{
+    display: none;
+  }
+  .sortbyhr {
+    width: 76%;
+}
+.linkedin-image{
+padding-left: 12px;
+    margin-top: 14px;
+ background-color: #e9e5df;
+ display: flex;
+ gap: 5px;
+}
+.ulli{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 228px;
+    margin-left: 2px;
+}
+.li1 {
+display: flex;
+justify-content: space-around;
+   color: #00000099;
+    font-size: 12px;
+}
+.linkedin{
+     height: 17px;
+        width: 55px;
+}
+.linkedin-image span{
+    margin-top: 2px;
+    font-size: 12px;
+}
+}
+@media screen and (max-width: 1024px) {
+  .left-section {
+    width: 30%;
+  }
+  .middle-section {
+    width: 45%;
+  }
+  .right-section {
+    width: 25%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .main {
+    margin: 1rem;
+  }
+  .left-section{
+    width: 30%;
+  }
+  .right-section {
+    display: none;
+  }
+  .middle-section{
+    width: 70%;
+  }
+  .main-nav{
+    padding:0px;
+  }
+ .nav-sec1 input{
+    display: none;
+  }
+  #img2{
+    position: absolute;
+    left: 4rem;
+    transform: scale(1);
+  }
+  .nav-sec1{
+    width: 10%;
+  }
+  .nav-sec2{
+     width: 70%;
+  }
+}
+@media screen and (max-width: 426px) {
+  .main {
+    flex-direction: column;
+    margin: 0;
+    margin-top: 0.5rem;
+  }
+  .left-section,
+  .middle-section {
+    width: 100%;
+    border-radius: 0px;
+  }
+  .right-section {
+    display: none;
+  }
+  .left2{
+    display: none;
+  }
+  .box4-1{
+     display: none;
+  }
+  .nav-sec1{
+    width: 20%;
+  }
+  .nav-sec2{
+     width: 80%;
+  }
+   .nav-sec3{
+     display: none;
+  }
+  .nav-sec2 span{
+    display: none;
+  }
+  .left1{
+    border-radius: 4px;
+  }
+  .backgraoundimg{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+  }
+} 
+@media screen and (min-width: 1440px){
+    .right3{
+          background-color: #e9e5df;
+                     position: sticky;
+    top: 21.8rem;
+    margin-left: 16px;
+}
+.ulli{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 250px;
+    margin-left: 27px;
+}
+.li1 {
+display: flex;
+justify-content: space-around;
+   color: #00000099;
+    font-size: 15px;
+}
+.linkedin-image{
+padding-left: 27px;
+    margin-top: 14px;
+ background-color: #e9e5df;
+ display: flex;
+ gap: 5px;
+}
+.linkedin{
+       height: 20px;
+    width: 70px;
+}
+.linkedin-image span{
+    margin-top: 2px;
+    font-size: 15px;
+}
+
+}
