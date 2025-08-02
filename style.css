@@ -884,7 +884,7 @@ margin-top: 10px;
 /* section 3rd div 2nd starts from here*/
 .right2{
             position: sticky;
-top: 65px;
+top: 80px;
     border-radius: 16px;
     background-color: transparent;
 }
@@ -1019,6 +1019,9 @@ justify-content: space-around;
   .nav-sec2{
      width: 70%;
   }
+    .sortbyhr {
+    width: 81%;
+}
 }
 @media screen and (max-width: 426px) {
   .main {
@@ -1059,6 +1062,9 @@ justify-content: space-around;
     border-top-left-radius: 4px;
     border-top-right-radius: 4px;
   }
+  .sortbyhr {
+    width: 77%;
+}
 } 
 @media screen and (min-width: 1440px){
     .right3{
@@ -1095,5 +1101,7 @@ padding-left: 27px;
     margin-top: 2px;
     font-size: 15px;
 }
-
+.sortbyhr {
+        width: 84%;
+    }
 }
